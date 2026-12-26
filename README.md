@@ -1,486 +1,547 @@
-<!-- ==================== HEADER ==================== -->
+<!-- ==================== ANIMATED HEADER ==================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FFEB32&height=180&section=header&text=SHIJO%20SYLAN&fontSize=55&fontColor=101010&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20AI%2FML%20%7C%20Creative%20Builder&descAlignY=58&descSize=17" alt="Shijo Sylan developer banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2945FF,100:9747FF&height=220&section=header&text=SHIJO%20SYLAN&fontSize=65&fontColor=FFEB32&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20AI%20Research%20%7C%20Creative%20Coding&descAlignY=60&descSize=18&descColor=FFFFFF" />
 
-# 👋 Hey, I'm Shijo Sylan
+<a href="https://shijo.me/">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=F7C928&center=true&vCenter=true&width=700&lines=Hello+World!+I'm+Shijo+Sylan.;Building+AI-powered+applications.;Exploring+explainable+AI.;Creating+interactive+web+experiences.;Turning+ideas+into+working+projects.;Still+building.+Still+exploring." alt="Animated introduction" />
+</a>
 
-### Computer Science Engineer in the Making
+<br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=E5B900&center=true&vCenter=true&width=700&lines=AI%2FML+Enthusiast;Full-Stack+Developer;Creative+Frontend+Developer;Building+Interactive+Web+Experiences;Exploring+Cybersecurity+%26+Edge+AI;Always+Learning+and+Building" alt="Animated developer roles"/>
+<a href="https://shijo.me/">
+<img src="https://img.shields.io/badge/PORTFOLIO-FFEB32?style=for-the-badge&logo=googlechrome&logoColor=101010" />
+</a>
+<a href="https://www.linkedin.com/in/shijo-sylan/">
+<img src="https://img.shields.io/badge/LINKEDIN-2945FF?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:shijosylan@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-101010?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-<br/>
+<br><br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-shijo.me-FFEB32?style=for-the-badge&logo=googlechrome&logoColor=101010)](https://shijo.me/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shijo%20Sylan-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shijo-sylan/)
-[![GitHub](https://img.shields.io/badge/GitHub-shijo--hex-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shijo-hex)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shijosylan@gmail.com)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=shijo-hex&color=e5b900&style=for-the-badge&label=PROFILE+VIEWS)
-![GitHub followers](https://img.shields.io/github/followers/shijo-hex?style=for-the-badge&logo=github&label=Followers&color=181717)
+<img src="https://komarev.com/ghpvc/?username=shijo-hex&label=PROFILE+VIEWS&color=2945FF&style=flat-square" />
 
 </div>
 
----
+<!-- ==================== DIVIDER ==================== -->
 
-<!-- ==================== ABOUT ==================== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FFEB32,50:2945FF,100:9747FF&height=3" />
 
-# 🚀 About Me
+<div align="center">
 
-I'm **Shijo Sylan**, a B.Tech Computer Science & Engineering student from Kerala, India.
+## ⚡ THE PROJECT ARCHIVE
 
-I enjoy building practical digital products, developing interactive web experiences, and exploring how artificial intelligence can solve real-world problems.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2000&pause=1200&color=648BFF&center=true&vCenter=true&width=600&lines=%24+initializing+project+archive...;%24+loading+repositories...;%24+11+projects+and+concepts+found.;%24+ready+to+explore." alt="Loading project archive" />
 
-My interests include **AI/ML, Full-Stack Development, Cybersecurity, Computer Vision, IoT, and Creative Development**.
+</div>
 
-### 💡 What I Do
+```yaml
+developer: Shijo Sylan
+location: Kerala, India
+project_archive:
+  artificial_intelligence: 3
+  web_and_visualization: 3
+  browser_games: 2
+  payment_systems: 1
+  research_concepts: 2
+status: building_and_exploring
+```
 
-- 🤖 Build and explore AI/ML applications.
-- 🌐 Develop responsive websites and full-stack applications.
-- 🎨 Create interactive interfaces and motion-driven experiences.
-- 🔐 Explore cybersecurity and secure system design.
-- 🔌 Experiment with Raspberry Pi, ESP32 and Edge AI.
-- 🎮 Develop browser games and creative programming projects.
-- ⚙️ Build automation tools and backend APIs.
-- 🏆 Participate in hackathons and collaborative projects.
+<!-- ==================== AI PROJECTS ==================== -->
 
-### 📌 Quick Info
+<div align="center">
 
-| | |
-|---|---|
-| 👤 Name | Shijo Sylan |
-| 🎓 Degree | B.Tech Computer Science & Engineering |
-| 🏫 College | John Cox Memorial CSI Institute of Technology |
-| 📍 Location | Thiruvananthapuram, Kerala, India |
-| 💻 Focus | AI/ML & Full-Stack Development |
-| 🎨 Creative Side | Interactive UI, Animation & Browser Games |
-| 🌐 Portfolio | [shijo.me](https://shijo.me/) |
-| 📩 Email | [shijosylan@gmail.com](mailto:shijosylan@gmail.com) |
+# 🧠 ARTIFICIAL INTELLIGENCE
 
----
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=1000&color=9747FF&center=true&vCenter=true&width=600&lines=Training+models...;Analyzing+patterns...;Making+predictions+explainable..." />
 
-<!-- ==================== TECH STACK ==================== -->
+</div>
 
-# 🛠️ Tech Stack
+## 01 / NeuroScan AI
 
-## 💻 Programming Languages
+> Explainable AI for Brain MRI Analysis
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Research](https://img.shields.io/badge/FINAL_YEAR-RESEARCH-9747FF?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-PROTOTYPE-FFEB32?style=for-the-badge&labelColor=101010)
 
-## 🌐 Frontend Development
+An academic research prototype exploring brain MRI classification,
+segmentation and explainable deep learning.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
+### Architecture
 
-**Areas:** Responsive Design · Interactive UI · CSS Animation · Creative Frontend · Accessibility
+```text
+                 Brain MRI
+                     │
+              Preprocessing
+                     │
+          ┌──────────┴──────────┐
+          ▼                     ▼
+      ResNet-50          EfficientNet-B7
+          │                     │
+          └──────────┬──────────┘
+                     ▼
+            Ensemble Prediction
+                     │
+              Grad-CAM Analysis
+                     │
+                 PDF Report
+```
 
-## ⚙️ Backend Development
+- Brain MRI classification
+- Model comparison
+- Ensemble predictions
+- Explainable AI heatmaps
+- Segmentation workflow
+- PDF report generation
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-181717?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,pytorch,ts,react&theme=dark" />
 
-**Areas:** REST APIs · Authentication · Backend Logic · Database Integration
+<br>
 
-## 🗄️ Databases
+[![Source Code](https://img.shields.io/badge/VIEW_SOURCE-101010?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shijo-hex/NeuroScan-AI-Portable)
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-## 🤖 AI & Machine Learning
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
-- Machine Learning
-- Deep Learning
-- Computer Vision
-- Natural Language Processing
-- Explainable AI
-- Image Classification
-- Model Evaluation
-- Edge AI & TinyML
-
-## 🔐 Cybersecurity
-
-- Network Security
-- Malware Detection
-- Secure File Handling
-- Threat Detection
-- Encryption Concepts
-- AES-256
-- Security Monitoring
-
-## 🔌 IoT & Embedded Systems
-
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-323330?style=for-the-badge&logo=espressif&logoColor=white)
-
-**Exploring:** Embedded Systems · Edge Computing · IoT Architecture
-
-## 🧰 Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+> Academic research prototype without clinical validation.
 
 ---
 
-<!-- ==================== PROJECTS ==================== -->
+## 02 / Code Integrity System
 
-# 🚀 Featured Projects
+> Understanding how students arrive at their solutions.
 
-## 🎮 MADI — 404: Block Breaker
+![Hackathon](https://img.shields.io/badge/IBM_BOB_2.0-HACKATHON-2945FF?style=for-the-badge)
 
-A retro browser arcade game with a monochrome pixel interface and bright yellow accents.
+A coding examination and analysis platform designed to help instructors
+review submissions, coding behavior and student explanations.
 
-Break error-code blocks, control the paddle and clear five playable rounds.
+```text
+Code Submission
+      │
+      ├── Written Viva
+      ├── Submission Comparison
+      ├── Activity Analysis
+      └── Faculty Review
+```
 
-### Features
+- Coding examination interface
+- Written explanations
+- Submission comparison
+- Activity monitoring
+- Human-in-the-loop assessment
 
-- 🕹️ Five playable rounds
-- ⚡ 0.5×, 1× and 2× game speed controls
-- 🧱 Block-breaking gameplay
-- 🎨 Retro pixel-inspired interface
-- 💻 Browser-based gameplay
+<img src="https://skillicons.dev/icons?i=python,flask,html,css,js&theme=dark" />
 
-**Tech**
+<br>
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-[📂 Source Code](https://github.com/shijo-hex/shijo-site/tree/main/madi) · [🌐 Portfolio](https://shijo.me/)
-
----
-
-## 🌐 Shijo.me — Personal Portfolio
-
-My personal developer portfolio for showcasing projects, skills and interactive experiments.
-
-### Features
-
-- Responsive layouts
-- Light and dark themes
-- Interactive project showcases
-- Creative frontend elements
-- Custom visual identity
-
-[🌐 Live Website](https://shijo.me/) · [📂 Source Code](https://github.com/shijo-hex/shijo-site)
+[![Source Code](https://img.shields.io/badge/VIEW_SOURCE-101010?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shijo-hex/Code-Integrity-System)
 
 ---
 
-## 🔁 Brightloop — Subscription Management System
+## 03 / AI-Powered Grievance Redressal
 
-A full-stack subscription management application developed for the **Odoo Hackathon**.
+> Helping public complaints reach the right department.
+
+![GovTech](https://img.shields.io/badge/CIVIC_TECH-AI_PROTOTYPE-9747FF?style=for-the-badge)
+![Recognition](https://img.shields.io/badge/IEDC-4TH_POSITION-FFEB32?style=for-the-badge&labelColor=101010)
+
+A civic technology prototype exploring automated complaint
+classification, prioritization and department routing.
+
+```text
+Citizen Complaint
+        ↓
+   NLP Analysis
+        ↓
+ Classification
+        ↓
+ Priority Assignment
+        ↓
+ Department Routing
+        ↓
+   Admin Dashboard
+```
+
+- Natural language processing
+- Complaint categorization
+- Automated routing
+- Priority assignment
+- Administrative workflows
+
+🏆 **4th Position — IEDC Startup Summit 2026 College Selection Round**
+
+<img src="https://skillicons.dev/icons?i=python,flask,html,css,js&theme=dark" />
+
+<!-- ==================== FULL STACK ==================== -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:9747FF,50:2945FF,100:FFEB32&height=3" />
+
+<div align="center">
+
+# 💻 FULL-STACK & WEB PROJECTS
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2300&pause=1000&color=648BFF&center=true&vCenter=true&width=600&lines=Building+interfaces...;Connecting+systems...;Bringing+ideas+to+life..." />
+
+</div>
+
+## 04 / Brightloop Software
+
+> Subscription Management System
+
+![Hackathon](https://img.shields.io/badge/ODOO-HACKATHON-714B67?style=for-the-badge)
+![Role](https://img.shields.io/badge/ROLE-TEAM_LEAD-FFEB32?style=for-the-badge&labelColor=101010)
+
+A subscription management platform developed during the Odoo Hackathon.
+
+Led a three-member team to build a centralized system for managing
+customers, subscriptions, invoices and payment records.
+
+![Brightloop Preview](https://github.com/user-attachments/assets/32501c47-48f1-4ad2-923a-f1cfa0ecb360)
 
 ### Features
 
 - Customer management
 - Product management
-- Subscription workflows
-- Dashboard interface
-- Authentication
-- Database integration
+- Subscription plans
+- Subscription lifecycle management
+- Invoice generation
+- Manual payment tracking
+- Role-based access
 
-**Tech**
+### Team
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+| Member | Role |
+|:---|:---|
+| Shijo Sylan | Team Lead |
+| Anusha S J | Team Member |
+| Shan V Sayaras | Team Member |
 
-[📂 GitHub Repository](https://github.com/shijo-hex/Subscription_Management_System)
+<img src="https://skillicons.dev/icons?i=ts,js&theme=dark" />
+
+<br>
+
+[![Source Code](https://img.shields.io/badge/VIEW_SOURCE-101010?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shijo-hex/Subscription_Management_System)
 
 ---
 
-## 🏛️ AI-Powered Grievance Redressal System
+## 05 / Echoes of Space
 
-A GovTech project designed to explore intelligent public grievance management.
+> Exploring what humanity leaves behind in space.
+
+![NASA](https://img.shields.io/badge/NASA-SPACE_APPS_CHALLENGE-2945FF?style=for-the-badge&logo=nasa&logoColor=white)
+
+A collaborative NASA Space Apps Challenge project combining interactive
+storytelling, maps and data visualization.
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2600&pause=900&color=648BFF&center=true&vCenter=true&width=600&lines=Scanning+Earth's+orbit...;Tracking+objects+in+space...;Exploring+the+echoes+of+humanity..." />
+
+</div>
+
+- Interactive maps
+- Space data visualization
+- Digital storytelling
+- Educational web experience
+
+🏅 **NASA Space Apps — Galactic Problem Solver**
+
+[![Source Code](https://img.shields.io/badge/TEAM_REPOSITORY-101010?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kiko-jelly/echoes-of-space)
+
+---
+
+## 06 / Shijo.me
+
+> My personal engineering playground.
+
+![Live](https://img.shields.io/badge/STATUS-LIVE-22C55E?style=for-the-badge)
+![Vanilla](https://img.shields.io/badge/BUILT_WITH-VANILLA_JS-FFEB32?style=for-the-badge&labelColor=101010)
+
+A handcrafted portfolio exploring motion design, interactive interfaces
+and creative frontend development.
 
 ### Features
 
-- NLP-based complaint classification
-- Automated grievance routing
-- Priority assignment
-- Admin dashboard
-- Automated workflows
+- GSAP animations
+- ScrollTrigger interactions
+- Interactive terminal
+- Responsive layouts
+- Custom cursor effects
+- Animated project showcases
+- Horizontal journey timeline
+- Integrated browser games
+- Personal UPI checkout
 
-**Recognition**
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github&theme=dark" />
 
-🏅 **4th Position — IEDC Startup Summit 2026 College Selection Round**
+<br>
 
-**Tech:** Python · Flask · NLP · HTML · CSS · JavaScript
-
----
-
-## 🧠 Code Integrity — AI-Based Coding Test Analysis
-
-A hackathon project exploring how coding-style fingerprinting and adaptive follow-up questions can help reviewers investigate suspicious coding behavior.
-
-### Features
-
-- Coding-style analysis
-- AST-based fingerprinting
-- Adaptive follow-up questions
-- Faculty review dashboard
-- Human-in-the-loop review
-
-**Tech:** Python · Flask · HTML · CSS · JavaScript · AI
-
-🏆 **IBM Bob 2.0 Hackathon Project**
+[![Live Website](https://img.shields.io/badge/VISIT_SHIJO.ME-FFEB32?style=for-the-badge&logo=googlechrome&logoColor=101010)](https://shijo.me/)
+[![Source Code](https://img.shields.io/badge/VIEW_SOURCE-101010?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shijo-hex/shijo-site)
 
 ---
 
-## 🔐 AI-Powered Secure USB Protection System
+## 07 / Personal UPI Checkout
 
-A security-focused concept exploring safer USB file handling.
+> A lightweight payment experience for mobile and desktop.
 
-### Areas
+![UPI](https://img.shields.io/badge/UPI-PAYMENT_INTERFACE-2945FF?style=for-the-badge)
 
-- USB security monitoring
-- Malware detection
-- Encrypted file handling
-- Threat analysis
-- Raspberry Pi integration
+A frontend-only payment interface supporting UPI applications
+and QR-based payment initiation.
 
-**Tech:** Python · Machine Learning · Raspberry Pi · AES-256
+```text
+           Enter Amount
+                │
+         Validate Amount
+                │
+       ┌────────┴────────┐
+       ▼                 ▼
+    Mobile            Desktop
+       │                 │
+   UPI Intent         QR Code
+       │                 │
+       └────────┬────────┘
+                ▼
+          UPI Application
+```
 
----
-
-## 💸 Personal UPI Checkout
-
-A frontend-only UPI payment interface designed for convenient mobile and desktop use.
-
-### Features
-
+- Dynamic QR codes
 - UPI intent links
-- QR code display
-- Copyable UPI ID
 - Amount validation
+- Copyable UPI ID
+- Responsive interface
 
-**Tech:** HTML · CSS · JavaScript · UPI
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
 
-[📂 Source Code](https://github.com/shijo-hex/shijo-site/tree/main/pay)
+<br>
+
+[![Live Checkout](https://img.shields.io/badge/VIEW_CHECKOUT-FFEB32?style=for-the-badge&logoColor=101010)](https://shijo.me/pay/)
+[![Source Code](https://img.shields.io/badge/VIEW_SOURCE-101010?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shijo-hex/shijo-site/tree/main/pay)
+
+<!-- ==================== GAME DEVELOPMENT ==================== -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FFEB32,50:9747FF,100:2945FF&height=3" />
+
+<div align="center">
+
+# 🎮 THE ARCADE
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=15&duration=1800&pause=1000&color=F7C928&center=true&vCenter=true&width=650&lines=INSERT+COIN...;PLAYER+01+READY;LOADING+MADI...;PRESS+START+TO+PLAY!" />
+
+</div>
+
+## 08 / MADI® — 404: Block Breaker
+
+> Sometimes a 404 page deserves a game.
+
+![Game](https://img.shields.io/badge/BROWSER-GAME-9747FF?style=for-the-badge)
+![Canvas](https://img.shields.io/badge/HTML5-CANVAS-FFEB32?style=for-the-badge&labelColor=101010)
+
+A retro-inspired browser arcade game built using JavaScript
+and HTML5 Canvas.
+
+<div align="center">
+
+```text
+╔══════════════════════════════════════╗
+║          M A D I  ·  4 0 4           ║
+║                                      ║
+║     ▓▓▓▓  ▓▓▓▓  ▓▓▓▓  ▓▓▓▓           ║
+║     ▒▒▒▒  ▒▒▒▒  ▒▒▒▒  ▒▒▒▒           ║
+║     ░░░░  ░░░░  ░░░░  ░░░░           ║
+║                                      ║
+║                   ●                  ║
+║                                      ║
+║              ━━━━━━━━━               ║
+║                                      ║
+║          PRESS START TO PLAY         ║
+╚══════════════════════════════════════╝
+```
+
+</div>
+
+### Game Features
+
+- 5 campaign stages
+- 3 secret stages
+- Local leaderboard
+- Synthesized audio
+- Keyboard and mouse controls
+- Mobile touch controls
+- Hidden developer Easter egg
+
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+
+<br>
+
+[![Play Now](https://img.shields.io/badge/▶_PLAY_NOW-FFEB32?style=for-the-badge&logoColor=101010)](https://shijo.me/madi/madi.html)
+[![Source Code](https://img.shields.io/badge/VIEW_SOURCE-101010?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shijo-hex/shijo-site/tree/main/madi)
 
 ---
 
-## 🚦 STEP-SAFE — Smart Transportation Safety
+## 09 / madi.me — Small Tasks, Tiny Adventures
 
-A proposed intelligent transportation framework exploring TinyML and few-shot learning for pedestrian and cyclist safety.
+> Turning everyday tasks into playable experiences.
 
-**Areas**
+![Creative](https://img.shields.io/badge/CREATIVE-CODING-9747FF?style=for-the-badge)
 
-- TinyML
-- Edge AI
-- Computer Vision
-- IoT
-- Intelligent Transportation
+A collection of browser-based mini-games exploring everyday
+productivity through playful interactions.
 
----
+| Game | Experience |
+|:---|:---|
+| 💤 Very Lazy Day | A comedy about getting through the morning |
+| 🌱 Little World | Build a tiny world, one small task at a time |
+| 👾 Procrastination Monster | Defeat the thing that keeps saying later |
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=2000&pause=1200&color=9747FF&center=true&vCenter=true&width=600&lines=ONE+SMALL+TASK...;ONE+TINY+VICTORY!;LEVEL+UP!" />
+
+</div>
+
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+
+<br>
+
+[![Source Code](https://img.shields.io/badge/VIEW_SOURCE-101010?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shijo-hex/madi)
 
 <!-- ==================== RESEARCH ==================== -->
 
-# 🔬 Research & Final-Year Project
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2945FF,50:9747FF,100:FFEB32&height=3" />
 
-## Cloud-Based Explainable AI for Brain MRI Analysis
+<div align="center">
 
-My final-year project explores a research prototype for brain tumor classification and explainable MRI analysis.
+# 🔬 RESEARCH & CONCEPTS
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=1000&color=9747FF&center=true&vCenter=true&width=600&lines=Exploring+new+possibilities...;Researching+intelligent+systems...;Experimenting+with+edge+AI..." />
+
+</div>
+
+## 10 / AI-Powered Secure USB Protection
+
+> Exploring safer ways to handle removable storage.
+
+![Status](https://img.shields.io/badge/STATUS-CONCEPT-FFEB32?style=for-the-badge&labelColor=101010)
+
+A cybersecurity concept combining embedded hardware,
+machine learning and secure file handling.
+
+### Proposed Features
+
+- USB device monitoring
+- Malware detection
+- Encrypted file storage
+- Threat analysis
+- Raspberry Pi integration
+
+<img src="https://skillicons.dev/icons?i=python,raspberrypi,linux&theme=dark" />
+
+---
+
+## 11 / STEP-SAFE
+
+> Smart Transportation and Pedestrian Safety
+
+![Status](https://img.shields.io/badge/STATUS-RESEARCH_PROPOSAL-9747FF?style=for-the-badge)
+
+An intelligent transportation concept exploring edge computing
+and machine learning for pedestrian and cyclist safety.
 
 ### Research Areas
 
-- MRI preprocessing
-- Brain tumor classification
-- ResNet-50
-- EfficientNet-B7
-- Ensemble learning
-- Grad-CAM explainability
-- Tumor segmentation
-- Longitudinal MRI analysis
-- Cloud-based dashboard
-
-### Proposed Workflow
+- TinyML
+- Few-shot learning
+- Edge AI
+- Computer vision
+- IoT integration
+- Intelligent transportation systems
 
 ```text
-MRI Input
-    ↓
-Preprocessing
-    ↓
-Deep Learning Models
-    ↓
-Classification
-    ↓
-Explainable AI
-    ↓
-Segmentation (where available)
-    ↓
-Research Dashboard
+ Road Environment
+        │
+        ▼
+ Visual Data Capture
+        │
+        ▼
+  Edge AI Processing
+        │
+        ▼
+    Risk Analysis
+        │
+        ▼
+    Safety Alerts
 ```
-
-This is a research-oriented prototype. Clinical validation would be required for medical use.
-
----
 
 <!-- ==================== HACKATHONS ==================== -->
 
-# 🏆 Hackathons & Experiences
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FFEB32,50:2945FF,100:9747FF&height=3" />
 
-| Event | Project / Participation |
-|---|---|
-| 🧠 IBM Bob 2.0 Hackathon | Code Integrity |
-| 🔁 Odoo Hackathon | Brightloop |
+<div align="center">
+
+# 🏆 HACKATHON BUILDS
+
+| Event | Project |
+|:---|:---|
+| 🧠 IBM Bob 2.0 Hackathon | Code Integrity System |
+| 🔁 Odoo Hackathon | Brightloop Software |
 | 🛰️ NASA Space Apps Challenge | Echoes of Space |
 | 🏛️ IEDC Startup Summit | AI-Powered Grievance Redressal |
-| 🌐 DevFest | Attendee |
-
----
-
-# 🏅 Achievements & Recognition
-
-- 🥉 **IEDC Startup Summit 2026** — 4th position in the college selection round.
-- 🛰️ **NASA Space Apps Challenge** — Galactic Problem Solver certificate.
-- 🧠 **IBM Bob 2.0 Hackathon** — Developed Code Integrity with my team.
-- 🔁 **Odoo Hackathon** — Built Brightloop, a subscription management system.
-- 🎨 Built and published my personal portfolio.
-- 🎮 Developed interactive browser experiences.
-- 💸 Created a personal UPI checkout interface.
-
----
-
-<!-- ==================== CURRENTLY ==================== -->
-
-# 🔭 Currently Building
-
-- 🔬 Explainable AI for brain MRI analysis
-- 🌐 Full-stack web applications
-- 🎨 Creative portfolio interactions
-- 🎮 Browser-based arcade games
-- 🧠 Machine learning experiments
-
-# 🌱 Currently Learning
-
-- Deep Learning
-- Computer Vision
-- Explainable AI
-- System Design
-- Backend Architecture
-- Edge AI & TinyML
-- Network Security
-- Advanced Web Animation
-
----
-
-<!-- ==================== GITHUB STATS ==================== -->
-
-# 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=shijo-hex&show_icons=true&hide_border=true&bg_color=101010&title_color=FFEB32&icon_color=FFEB32&text_color=FFFFFF" alt="GitHub statistics"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shijo-hex&layout=compact&hide_border=true&bg_color=101010&title_color=FFEB32&text_color=FFFFFF" alt="Most used languages"/>
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=shijo-hex&hide_border=true&background=101010&stroke=333333&ring=FFEB32&fire=FFEB32&currStreakLabel=FFEB32&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak"/>
 
 </div>
 
----
-
-<!-- ==================== ACTIVITY GRAPH ==================== -->
-
-# 📈 GitHub Activity
+<!-- ==================== TECHNOLOGIES ==================== -->
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=shijo-hex&bg_color=101010&color=FFFFFF&line=FFEB32&point=FFFFFF&area=true&area_color=665D12&hide_border=true" alt="GitHub contribution activity"/>
+# 🛠️ TECHNOLOGIES BEHIND MY PROJECTS
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,flask,pytorch,git,github,vscode,linux&perline=6&theme=dark" />
 
 </div>
 
----
+<!-- ==================== GITHUB ACTIVITY ==================== -->
 
-<!-- ==================== EDUCATION ==================== -->
-
-# 🎓 Education
-
-**Bachelor of Technology — Computer Science & Engineering**
-
-John Cox Memorial CSI Institute of Technology
-
-📍 Thiruvananthapuram, Kerala, India
-
----
-
-<!-- ==================== OPPORTUNITIES ==================== -->
-
-# 🤝 Open To
-
-- AI/ML projects and internships
-- Full-stack development opportunities
-- Creative frontend development
-- Open-source collaboration
-- Hackathons
-- Research collaborations
-- Startup projects
-
----
-
-<!-- ==================== PORTFOLIO ==================== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:9747FF,50:2945FF,100:FFEB32&height=3" />
 
 <div align="center">
 
-# 🌐 Explore My Portfolio
+# 📊 BUILD ACTIVITY
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=shijo-hex&bg_color=101010&color=FFEB32&line=648BFF&point=9747FF&area=true&area_color=2945FF&hide_border=true&radius=12&custom_title=Shijo%20Sylan%20%7C%20Contribution%20Activity" alt="Contribution activity graph" />
+
+<br><br>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=shijo-hex&theme=dark&hide_border=true&background=101010&ring=FFEB32&fire=9747FF&currStreakLabel=FFEB32&sideLabels=648BFF&dates=BBBBBB" alt="GitHub contribution streak" />
+
+</div>
+
+<!-- ==================== ANIMATED FOOTER ==================== -->
+
+<div align="center">
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=1300&color=F7C928&center=true&vCenter=true&width=700&lines=11+projects+and+concepts.;Countless+experiments.;Every+project+teaches+me+something.;The+next+build+is+already+in+my+head.;Still+building.+Still+exploring." alt="Still building. Still exploring." />
+
+<br><br>
 
 <a href="https://shijo.me/">
-<img src="https://img.shields.io/badge/VISIT_SHIJO.ME-FFEB32?style=for-the-badge&logo=googlechrome&logoColor=101010" height="45" alt="Visit Shijo.me"/>
+<img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-FFEB32?style=for-the-badge&logo=googlechrome&logoColor=101010" />
 </a>
 
-<br/><br/>
+<a href="https://www.linkedin.com/in/shijo-sylan/">
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-2945FF?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-Explore my projects, interactive interfaces, experiments and developer journey.
+<br><br>
 
-</div>
+**Designed & built by Shijo Sylan**
 
----
+<sub>Made with curiosity, caffeine and countless debugging sessions.</sub>
 
-<!-- ==================== CONTACT ==================== -->
-
-<div align="center">
-
-# 📬 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shijo-sylan/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FFEB32?style=for-the-badge&logo=googlechrome&logoColor=101010)](https://shijo.me/)
-[![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shijosylan@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shijo-hex)
-
-<br/>
-
-### 💡 Development Philosophy
-
-**Build useful things. Keep learning. Improve continuously.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FFEB32&height=100&section=footer" alt="Yellow footer"/>
-
-**Thanks for visiting my profile!**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9747FF,100:2945FF&height=140&section=footer&text=KEEP%20BUILDING.&fontSize=26&fontColor=FFEB32&animation=fadeIn&fontAlignY=70" />
 
 </div>
