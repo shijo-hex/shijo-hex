@@ -338,26 +338,6 @@ A responsive payment interface that supports desktop QR codes and mobile UPI app
 
 ---
 
-## 💼 Experience & Leadership
-
-### Quality & Operations Lead
-
-**IEDC JCMCSIIT**  
-July 2026 – Present
-
-- Coordinate student innovation initiatives.
-- Support executive committee operations.
-- Assist in organizing technical events and activities.
-- Contribute to operational planning and team coordination.
-
-### Python & Robotics Intern
-
-**PACE LAB**  
-July 2024
-
-- Practiced modular Python programming.
-- Explored robotics fundamentals.
-- Developed a machine learning prediction mini-project.
 
 ---
 
@@ -374,14 +354,6 @@ July 2024
 
 ---
 
-## 📜 Certifications
-
-- Google Cloud Computing Foundations Certificate
-- Python Programming — Infosys Springboard
-- Introduction to Artificial Intelligence — Infosys Springboard
-- Web Development Fundamentals — Infosys Springboard
-- ASAP Cloud Computing Workshop — IBM SkillsBuild
-- IBM Bob 2.0 Hackathon Certificate
 
 ---
 
